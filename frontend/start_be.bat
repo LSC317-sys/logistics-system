@@ -1,0 +1,1 @@
+cd /d D:\my-projects\logistics-backend && mvn spring-boot:run -q
